@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ChatChit</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="login-page" class="card">
+    <h1>ChatChit</h1>
+    <form id="login-form">
+        <input id="username" type="text" placeholder="Nhập tên của bạn" maxlength="30" autocomplete="off" required>
+        <button type="submit">Vào phòng</button>
+    </form>
+</div>
+
+<div id="chat-page" class="card hidden">
+    <header>
+        <h2>Phòng chung</h2>
+        <span id="status">Đang kết nối...</span>
+    </header>
+    <ul id="messages"></ul>
+    <form id="message-form">
+        <input id="message" type="text" placeholder="Nhập tin nhắn..." autocomplete="off">
+        <button type="submit">Gửi</button>
+    </form>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7.0.0/bundles/stomp.umd.min.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
